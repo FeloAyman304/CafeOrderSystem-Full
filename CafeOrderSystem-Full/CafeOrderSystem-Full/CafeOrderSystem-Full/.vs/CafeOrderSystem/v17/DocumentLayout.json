@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\OrderObservers.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\ui\\OrderObservers.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\core\\DrinkFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\core\\DrinkFactory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\AppSettings.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\AppSettings.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\data\\Database.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\data\\Database.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\AdminForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\ui\\AdminForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6C1A5B2E-4D3F-4A77-9B1E-2F5C8D7A9E10}|CafeOrderSystem\\CafeOrderSystem.vcxproj|solutionrelative:CafeOrderSystem\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DrinkFactory.h",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\core\\DrinkFactory.h",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\core\\DrinkFactory.h",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\core\\DrinkFactory.h",
+              "RelativeToolTip": "CafeOrderSystem\\core\\DrinkFactory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T13:44:41.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppSettings.h",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\AppSettings.h",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\AppSettings.h",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\AppSettings.h",
+              "RelativeToolTip": "CafeOrderSystem\\AppSettings.h",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T13:42:38.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Database.h",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\data\\Database.h",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\data\\Database.h",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\data\\Database.h",
+              "RelativeToolTip": "CafeOrderSystem\\data\\Database.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T13:41:35.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminForm.h",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\AdminForm.h",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\ui\\AdminForm.h",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\AdminForm.h",
+              "RelativeToolTip": "CafeOrderSystem\\ui\\AdminForm.h",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T13:41:24.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\main.cpp",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\main.cpp",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\main.cpp",
+              "RelativeToolTip": "CafeOrderSystem\\main.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-06T13:41:20.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderObservers.h",
+              "DocumentMoniker": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\OrderObservers.h",
+              "RelativeDocumentMoniker": "CafeOrderSystem\\ui\\OrderObservers.h",
+              "ToolTip": "E:\\Felo\\ECU_Level_4\\Sw design pattern\\CafeOrderSystem-Full\\CafeOrderSystem-Full\\CafeOrderSystem\\ui\\OrderObservers.h",
+              "RelativeToolTip": "CafeOrderSystem\\ui\\OrderObservers.h",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-06T13:40:36.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

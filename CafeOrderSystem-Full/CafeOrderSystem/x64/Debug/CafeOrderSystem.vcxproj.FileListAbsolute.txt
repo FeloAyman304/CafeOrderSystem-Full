@@ -1,0 +1,2 @@
+E:\Felo\ECU_Level_4\Sw design pattern\CafeOrderSystem-Full\CafeOrderSystem-Full\CafeOrderSystem\x64\Debug\CafeOrderSystem.vcxproj.AssemblyReference.cache
+C:\Users\VERO\Desktop\CafeOrderSystem-Full\CafeOrderSystem\x64\Debug\CafeOrderSystem.vcxproj.AssemblyReference.cache

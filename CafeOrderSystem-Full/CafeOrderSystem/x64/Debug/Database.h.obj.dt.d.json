@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\vero\\desktop\\cafeordersystem-full\\cafeordersystem\\data\\database.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\vero\\desktop\\cafeordersystem-full\\cafeordersystem\\appsettings.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
